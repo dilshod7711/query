@@ -11,10 +11,10 @@ import {
   Badge,
   Button,
 } from "@mantine/core";
-import { useDispatch } from "react-redux";
+import { useDispatch, useSelector } from "react-redux";
 import { deleteProduct } from "../../store/productSlice";
-
 const Products = () => {
+  const { isAuth } = useSelector((state) => state.auth);
   const dispatch = useDispatch();
 
   const { data: posts, isFetching } = useQuery({
@@ -74,9 +74,12 @@ const Products = () => {
                   👁 {post.viewCount}
                 </Badge>
 
-                <Button color="red" onClick={() => handleDelete(post.id)}>
-                  Delete
-                </Button>
+                {isAuth && (
+                  <Button color="red" onClick={() => handleDelete(post.id)}>
+                    Delete
+                  </Button>
+                )}
+                {!isAuth && ""}
               </Group>
             </Card>
           </Grid.Col>

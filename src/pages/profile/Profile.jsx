@@ -33,16 +33,8 @@ const Profile = () => {
         </button>
       </div>
 
-      {/* RIGHT SECTION (future dashboard content) */}
       <div className="flex-1 p-10">
-        <h2 className="text-2xl font-bold text-gray-800">
-          Dashboard kontent joyi
-        </h2>
-
-        <p className="mt-2 text-gray-600">
-          Bu bo‘limga keyinchalik statistikalar, settings, bannerlar yoki boshqa
-          sahifalar qo‘shilsa bo‘ladi.
-        </p>
+        <h2 className="text-2xl font-bold text-gray-800">......</h2>
       </div>
     </div>
   );
